@@ -133,4 +133,5 @@ Exemplo de uso: abra a rota `/biodiversidade` para ver a diversidade por bioma e
 
 ## 7. Teste de verificação
 
-(a preencher após o teste em pasta nova)
+Testado em Windows, com Python 3.14.4, clonando o repositório em uma pasta nova, criando um ambiente virtual e instalando o requirements.txt. Exemplo de uso: ao abrir http://127.0.0.1:9002/biodiversidade, a página mostra a diversidade por bioma.
+
